@@ -6,8 +6,10 @@ babel==2.18.0
     #   mkdocs-material
 backrefs==8.2
     # via mkdocs-material
-cachecontrol==0.14.4
-    # via mkdocs-rss-plugin
+cachecontrol[filecache]==0.14.4
+    # via
+    #   cachecontrol
+    #   mkdocs-rss-plugin
 cairocffi==1.7.1
     # via cairosvg
 cairosvg==2.9.1
@@ -26,7 +28,7 @@ cssselect2==0.10.1
     # via cairosvg
 defusedxml==0.7.1
     # via cairosvg
-filelock==4.2.9
+filelock==4.3.0
     # via cachecontrol
 ghp-import==2.1.0
     # via mkdocs
@@ -83,7 +85,7 @@ mkdocs-glightbox==0.5.3
     # via -r requirements.in
 mkdocs-macros-plugin==1.5.0
     # via -r requirements.in
-mkdocs-material==9.8.0
+mkdocs-material[git,imaging]==9.8.0
     # via -r requirements.in
 mkdocs-material-extensions==1.3.1
     # via mkdocs-material
